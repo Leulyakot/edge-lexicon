@@ -30,7 +30,7 @@ Every entry must pass the test: **use it in a sentence, and the meaning lands wi
 
 | # | Name | One-line definition |
 |---|------|---------------------|
-| 01 | [STILLGROUND](lexicon/01-stillground.md) | The invisible load-bearing foundation of a system, imperceptible because of how central it is |
+| 01 | [STILLGROUND](edge-lexicon/01-stillground.md) | The invisible load-bearing foundation of a system, imperceptible because of how central it is |
 | 02 | [WITNESSFALL](lexicon/02-witnessfall.md) | The structural impossibility of observing a system from outside when you are part of it |
 | 03 | [GRAINCAST](lexicon/03-graincast.md) | The permanent structural encoding a system carries after crossing a threshold event |
 | 04 | [PRESSENCE](lexicon/04-pressence.md) | Something real and causally powerful that has no direct surface — knowable only through its effects |
