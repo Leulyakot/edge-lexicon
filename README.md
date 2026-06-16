@@ -30,15 +30,15 @@ Every entry must pass the test: **use it in a sentence, and the meaning lands wi
 
 | # | Name | One-line definition |
 |---|------|---------------------|
-| 01 | [STILLGROUND](edge-lexicon/01-stillground.md) | The invisible load-bearing foundation of a system, imperceptible because of how central it is |
-| 02 | [WITNESSFALL](lexicon/02-witnessfall.md) | The structural impossibility of observing a system from outside when you are part of it |
-| 03 | [GRAINCAST](lexicon/03-graincast.md) | The permanent structural encoding a system carries after crossing a threshold event |
-| 04 | [PRESSENCE](lexicon/04-pressence.md) | Something real and causally powerful that has no direct surface — knowable only through its effects |
-| 05 | [THRUMFALL](lexicon/05-thrumfall.md) | The full arc of simultaneous real multiplicity, settling, and the traces left by what was equally real |
+| 01 | [STILLGROUND](https://github.com/Leulyakot/edge-lexicon/blob/master/01-stillground.md) | The invisible load-bearing foundation of a system, imperceptible because of how central it is |
+| 02 | [WITNESSFALL](https://github.com/Leulyakot/edge-lexicon/blob/master/02-witnessfall.md) | The structural impossibility of observing a system from outside when you are part of it |
+| 03 | [GRAINCAST](https://github.com/Leulyakot/edge-lexicon/blob/master/03-graincast.md) | The permanent structural encoding a system carries after crossing a threshold event |
+| 04 | [PRESSENCE](https://github.com/Leulyakot/edge-lexicon/blob/master//04-pressence.md) | Something real and causally powerful that has no direct surface — knowable only through its effects |
+| 05 | [THRUMFALL](https://github.com/Leulyakot/edge-lexicon/blob/master/05-thrumfall.md) | The full arc of simultaneous real multiplicity, settling, and the traces left by what was equally real |
 
 ## Architecture
 
-These are not independent entries. See [architecture/relationships.md](architecture/relationships.md) for how they connect.
+These are not independent entries. See [architecture/relationships.md](https://github.com/Leulyakot/edge-lexicon/blob/master/relationships.md) for how they connect.
 
 ## FIELDMAP — applied cases
 
@@ -46,11 +46,11 @@ FIELDMAP is Groundwork's structural audit product. It applies the Edge Lexicon m
 
 | Organization | Moment | File |
 |---|---|---|
-| [Nike, Inc.](fieldmaps/nike-2026.md) | CEO transition, DTC pivot failure, Win Now restructuring | June 2026 |
+| [Nike, Inc.](https://github.com/Leulyakot/edge-lexicon/blob/master/nike-2026.md) | CEO transition, DTC pivot failure, Win Now restructuring | June 2026 |
 
 ## Contributing
 
-See [methodology/how-we-hunt.md](methodology/how-we-hunt.md) for the full process.
+See [methodology/how-we-hunt.md](https://github.com/Leulyakot/edge-lexicon/blob/master/how-we-hunt.md) for the full process.
 
 ---
 
